@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="266" class="">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="233" class="">
     <defs>
         <style/>
     </defs>
@@ -29,33 +29,13 @@
                                 <div class="details">
                                     <div>on branch <span class="code">main</span></div>
                                     <div class="commit">
-                                        <div class="sha">#d1ca097</div>
-                                        <div class="message">admin: moderators draft documents, owner reviews
+                                        <div class="sha">#54f56b8</div>
+                                        <div class="message">cherry-assets: list the bucket once instead of a HEAD per object
 
-Moderators reach Documents: they draft, validate and submit a draft for
-review; only the owner publishes (the approval), rolls back or rejects a
-review. Moderators discard only their own drafts. Requests live in meta
-docs.reviews (no schema change); DiscardDraft forgets a request in its
-own transaction. The owner's sidebar counts waiting reviews. The draft
-editor starts from opdata.DraftBody. Restart stays owner-only (tested).
-
-Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;</div>
-                                    </div>
-                                    <div class="commit">
-                                        <div class="sha">#2ac10a4</div>
-                                        <div class="message">official: booleans default true, editor shows every key
-
-All four official.json booleans (official_profile, official_own_profile,
-show_birthday, auto_accept) are plain bools that default to true when the
-key is absent; auto_accept was false (owner, 2026-12-01). Decoding stays
-strict inside each account.
-
-opdata FullDrafts/DraftBody: a document can ask the staff draft to start
-from its decoded value encoded again, so an omitted key shows with its
-default. official.json uses it.
-
-REFERENCE: the red official/GM name is Room Party only; Square name tags
-colour self/players/NPC types, never by the official or GM list.
+A full upload spent most of its time on one HEAD per object (56 min for
+352k objects). The run now lists static/ and cherry/ once (size + ETag)
+and PUTs only objects that are absent or differ. Default concurrency
+8 -&gt; 64 and the R2 client keeps 64 idle connections to match.
 
 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;</div>
                                     </div>
@@ -76,22 +56,8 @@ Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;</div>
                                 <div class="details">
                                     <div>on branch <span class="code">main</span></div>
                                     <div class="commit">
-                                        <div class="sha">#79c64b4</div>
-                                        <div class="message">assets: optional r2_region for S3-compatible stores other than R2
-
-The SigV4 region was fixed to "auto" (R2). cloudflare.json may now set
-r2_region (e.g. us-west-004 for Backblaze B2); absent keeps "auto".
-DATASET.md records the B2 test: requests work, but a new account was
-throttled at ~50 uploads/s (503 SlowDown) and ~20 downloads/s (429).
-
-Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;</div>
-                                    </div>
-                                    <div class="commit">
-                                        <div class="sha">#af4a10c</div>
-                                        <div class="message">test: Suggested sync test follows the real clock
-
-The route reads time.Now(), but the test fixed the connection time at
-2026-12-01 11:00 UTC, so it failed once active_hours (24) had passed.
+                                        <div class="sha">#17eaa02</div>
+                                        <div class="message">docs: VPS move goes to Europe; drop the Chicago provider name
 
 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;</div>
                                     </div>
@@ -112,8 +78,14 @@ Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;</div>
                                 <div class="details">
                                     <div>on branch <span class="code">main</span></div>
                                     <div class="commit">
-                                        <div class="sha">#6750792</div>
-                                        <div class="message">economy: adjust Garden NPC placements for non-Classic maps</div>
+                                        <div class="sha">#0cfae93</div>
+                                        <div class="message">docs: qbe donation (qbe-backup-20261202) surveyed, not yet a root
+
+Read-only survey of the renamed iOS v8.1.0.1 sandbox: no Cherry
+markers, 22.8k new item ids, new Circle/Square/Garden map designs,
+all butler voices, and a ground-truth Traditional Chinese string table.
+
+Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;</div>
                                     </div>
                                 </div>
                             </section>
