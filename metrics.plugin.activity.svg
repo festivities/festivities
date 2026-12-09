@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="283" class="">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="266" class="">
     <defs>
         <style/>
     </defs>
-    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}h2{margin:8px 0 2px;padding:0;color:#0366d6;font-weight:400;font-size:16px}h2 svg{fill:currentColor}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.row{display:flex;flex-wrap:wrap}.row section{flex:1 1 0}#metrics-end,.fill-width{width:100%}.avatar{border-radius:50%;margin:0 6px}.post{align-items:flex-start}.activity{margin-bottom:12px}.activity .field{width:100%;overflow:hidden;text-overflow:ellipsis;max-width:450px;white-space:nowrap;margin-bottom:0}.activity .field .content{flex-grow:1;text-overflow:ellipsis;overflow:hidden}.activity .commit .sha,.activity .repo{display:inline;color:#58a6ff}.activity .code,span.code{background-color:#7777771f;padding:1px 5px;font-size:80%;border-radius:6px;color:#777;font-family:SFMono-Regular,Consolas,Liberation Mono,Menlo,monospace;margin:0 4px -3px}.activity .details{padding-left:38px;display:flex;flex-direction:column;font-size:13px;color:#666}.activity .commit{display:flex;align-items:center}.activity .commit .sha,code{font-family:SFMono-Regular,Consolas,Liberation Mono,Menlo,monospace}.activity .commit .sha{margin-right:4px}.activity .commit .message{overflow:hidden;text-overflow:ellipsis;width:360px;white-space:nowrap}.activity .details&gt;.comment{overflow:hidden;text-overflow:ellipsis;display:block;width:420px;margin-top:6px;border-left:3px solid #777777b2;padding-left:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.deleted{color:#da3633}code{background-color:#7777771f;display:inline-block;border-radius:6px;color:#777;padding:1px 5px;font-size:80%}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}</style>
+    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}h2{margin:8px 0 2px;padding:0;color:#0366d6;font-weight:400;font-size:16px}h2 svg{fill:currentColor}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.row{display:flex;flex-wrap:wrap}.row section{flex:1 1 0}#metrics-end,.fill-width{width:100%}.post{align-items:flex-start}.activity{margin-bottom:12px}.activity .field{width:100%;overflow:hidden;text-overflow:ellipsis;max-width:450px;white-space:nowrap;margin-bottom:0}.activity .field .content{flex-grow:1;text-overflow:ellipsis;overflow:hidden}.activity .commit .sha,.activity .repo{display:inline;color:#58a6ff}.activity .code,span.code{background-color:#7777771f;padding:1px 5px;font-size:80%;border-radius:6px;color:#777;font-family:SFMono-Regular,Consolas,Liberation Mono,Menlo,monospace;margin:0 4px -3px}.activity .details{padding-left:38px;display:flex;flex-direction:column;font-size:13px;color:#666}.activity .commit{display:flex;align-items:center}.activity .commit .sha,code{font-family:SFMono-Regular,Consolas,Liberation Mono,Menlo,monospace}.activity .commit .sha{margin-right:4px}.activity .commit .message{overflow:hidden;text-overflow:ellipsis;width:360px;white-space:nowrap}code{background-color:#7777771f;display:inline-block;border-radius:6px;color:#777;padding:1px 5px;font-size:80%}.space{margin-left:7px}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}</style>
     <style/>
     <foreignObject x="0" y="0" width="100%" height="100%">
         <div xmlns="http://www.w3.org/1999/xhtml" xmlns:xlink="http://www.w3.org/1999/xlink" class="items-wrapper">
@@ -29,37 +29,8 @@
                                 <div class="details">
                                     <div>on branch <span class="code">main</span></div>
                                     <div class="commit">
-                                        <div class="sha">#3c68113</div>
-                                        <div class="message">docs: player report findings, list/recycle reference, Raspberry requests
-
-CONTRACT: discovery limits.recycle_items (section 4) and three client
-patch requests to Raspberry (unused shop-reply copy, unused closet
-FastWriter, server-sized recycle groups). REFERENCE: list size and
-recycle group facts. PLAN: the 2026-12-06 player reports, built and
-not deployed.
-
-Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;</div>
-                                    </div>
-                                    <div class="commit">
-                                        <div class="sha">#ffd9054</div>
-                                        <div class="message">perf(shop): trim default keys from list rows; 500-item recycle
-
-Fashion Shop tabs reached 15,543 rows after the qbe import and the
-client parses and deep-copies the whole reply before drawing a tab.
-Its parsers read every key through plain jsoncpp accessors with no
-presence check (verified in IDA), so a missing key reads exactly like
-"" / false / 0:
-
-- fashion rows drop keys at their default (a plain row keeps only
-  itemCode, itemID, price, discountedPrice, selling, display);
-- closet rows drop newArrival, specialEffects and an undyed dyeType;
-- interior inventory rows drop newArrival and specialEffects.
-
-Recycle accepts up to store.MaxRecycleItems (500) per request, while
-purchases and gifts stay at 100. The limit is announced in
-/cherry/v1/info limits.recycle_items for a patched client; stock
-clients keep sending 100. Seq and code lookups are built once instead
-of scanned per item under AccountsMu.
+                                        <div class="sha">#16cd974</div>
+                                        <div class="message">docs: close the filter switch and Raspberry's build, revise the handoff
 
 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;</div>
                                     </div>
@@ -80,28 +51,28 @@ Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;</div>
                                 <div class="details">
                                     <div>on branch <span class="code">main</span></div>
                                     <div class="commit">
-                                        <div class="sha">#6447398</div>
-                                        <div class="message">feat(staff): Recycle Bin with edit history; countries from country.is only
-
-An edit keeps the entry as it was, and a picture that leaves the game (entry deleted or edited, profile photo changed, staff removal) is binned instead of deleted: staff see it, the game answers 404 and it cannot be posted again. /bin and /bin/photos list all of it; the owner can delete a picture for good. Replaces the file map of the previous commit with media_files.binned (schema v15, not shipped before).
-
-The staff pages' country no longer uses what the phone sends. The lookup covers every avatar with a known last network, online or not.
+                                        <div class="sha">#0b6604e</div>
+                                        <div class="message">docs: accept handoff; review of 0e0d8ab..5fdd415, filter and quota fixes
 
 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;</div>
                                     </div>
                                     <div class="commit">
-                                        <div class="sha">#f8290e1</div>
-                                        <div class="message">feat(diary): keep deleted entries and comments for staff (schema v15)
+                                        <div class="sha">#54f5b65</div>
+                                        <div class="message">fix(media): Recycle Bin photos no longer count towards a player's storage
 
-An entry or comment that a player or staff deletes goes to deleted_diary under its author's avatar id, with its likes, comments and who deleted it. Its photos stay on disk for staff; the game answers 404 for them. /diary?deleted=1 lists them.
+Since the Recycle Bin, deleting a photo freed no space, so a player at the limit could never upload again. The bin still counts towards the server-wide cap, because it fills the disk.
 
 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;</div>
                                     </div>
                                     <div class="commit">
-                                        <div class="sha">#13455d8</div>
-                                        <div class="message">feat(staff): reported photos, a page per diary entry with its comments
+                                        <div class="sha">#27eaa6f</div>
+                                        <div class="message">fix(filter): refuse photos flagged in Watch mode once Block is on
 
-A diary report shows the post's pictures (a shared post's are the original's) and links to the entry. /diary/{no} has an entry and all its comments; list cards show the newest three and comments link to their entry. The player page links to the player's diary entries. Rows loaded by scrolling no longer demand a removal reason.
+Any stored result counted as settled, so a photo that Watch mode (or milder rules) had flagged could still be posted in Block mode. The post, edit or profile save that names it is now refused from the kept result, and the photo goes to the Recycle Bin. The switch itself removes nothing.
+
+A picture row without its file gets a result too: the background check came back to it every round.
+
+Staff pages no longer ask for a Discord sign-in in the last five minutes; that rule was removed on 2026-12-05.
 
 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;</div>
                                     </div>
@@ -122,10 +93,8 @@ Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;</div>
                                 <div class="details">
                                     <div>on branch <span class="code">main</span></div>
                                     <div class="commit">
-                                        <div class="sha">#e62a32a</div>
-                                        <div class="message">feat(staff): live Photos pages
-
-The first page of Photos and of the Recycle Bin's photos updates every 5 seconds: new pictures appear, filter results change and removed pictures go. Polling and picture loads do not keep a staff session alive.
+                                        <div class="sha">#a675a87</div>
+                                        <div class="message">docs: second burst of the connection flood
 
 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;</div>
                                     </div>
